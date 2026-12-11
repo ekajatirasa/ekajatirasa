@@ -1,17 +1,81 @@
 <h1 align="center">Hi, I'm Eka 👋</h1>
-<h3 align="center">Welcome to my GitHub profile! 🚀</h3>
+<p align="center">
+  <b>DevOps Engineer</b> · Kubernetes · GitOps · CI/CD · DevSecOps · Observability<br/>
+  Jakarta, Indonesia
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ekajatirasa"><img src="https://img.shields.io/badge/LinkedIn-ekajatirasa-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:ekajatirasa@gmail.com"><img src="https://img.shields.io/badge/Email-ekajatirasa%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-# 💫 About Me:
-🚀 DevOps Engineer passionate about building reliable, automated, and observable systems.  
-💻 Currently managing CI/CD pipelines and monitoring stacks (Prometheus, Grafana, Loki).  
-⚙️ Experienced with Docker and Harbor registry for container orchestration and image lifecycle management.  
-🌱 Always exploring new tools to improve deployment workflows and infrastructure reliability.
+---
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/eka-jatirasa) 
+### About me
 
-# 💻 Tech Stack:
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+I build the delivery platform that application teams ship on: pipelines, Kubernetes, GitOps and the security and monitoring around them.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-![snake gif](https://github.com/ekajatirasa/ekajatirasa/blob/output/github-snake-dark.svg)
+- 🚢 **DevOps Engineer at PLN Icon Plus** — I own CI/CD and GitOps delivery for an enterprise platform of **20+ .NET and Node.js microservices** on on-prem Kubernetes (RKE2).
+- 🧩 Built **reusable pipeline templates** (Azure DevOps and GitLab CI) so every service gets the same build → scan → deploy flow without copy-pasted YAML.
+- 🔁 Designed **GitOps delivery with Argo CD ApplicationSets and one generic Helm chart** — onboarding a service is a single values file.
+- 🔐 Run **DevSecOps gates** in the pipeline: SAST, SCA and DAST (Fortify, Sonatype Nexus IQ, SonarQube).
+- 📈 Keep services observable with **Prometheus, Grafana, ELK and Datadog**.
+
+### ⭐ Featured project
+
+#### [k8s-gitops-platform](https://github.com/ekajatirasa/k8s-gitops-platform)
+
+[![ci-orders-api](https://github.com/ekajatirasa/k8s-gitops-platform/actions/workflows/ci-orders-api.yml/badge.svg)](https://github.com/ekajatirasa/k8s-gitops-platform/actions/workflows/ci-orders-api.yml)
+[![ci-catalog-api](https://github.com/ekajatirasa/k8s-gitops-platform/actions/workflows/ci-catalog-api.yml/badge.svg)](https://github.com/ekajatirasa/k8s-gitops-platform/actions/workflows/ci-catalog-api.yml)
+[![platform-checks](https://github.com/ekajatirasa/k8s-gitops-platform/actions/workflows/platform-checks.yml/badge.svg)](https://github.com/ekajatirasa/k8s-gitops-platform/actions/workflows/platform-checks.yml)
+
+A production-style delivery platform you can run on a laptop with `make up` — the same patterns I use at work, rebuilt with open-source tools:
+
+- **Reusable GitHub Actions workflows** (parent/child) for Node.js and .NET services
+- **Security gates before anything ships** — Semgrep SAST, Trivy SCA + image scan, OWASP ZAP DAST
+- **One generic Helm chart** with secure defaults (non-root, read-only FS, probes, HPA, PDB)
+- **Argo CD ApplicationSets** — staging auto-syncs, production is promoted by pull request
+- **Prometheus alerts + Grafana RED dashboard** shipped with the repo
+- The same pipeline written for **Azure DevOps** and **GitLab CI**
+
+### 🛠️ Tech stack
+
+**Containers & orchestration**<br/>
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![RKE2](https://img.shields.io/badge/RKE2-0075A8?logo=rancher&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
+![Harbor](https://img.shields.io/badge/Harbor-60B932?logo=harbor&logoColor=white)
+
+**CI/CD & GitOps**<br/>
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?logo=azuredevops&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?logo=argo&logoColor=white)
+
+**DevSecOps**<br/>
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?logo=sonarqube&logoColor=white)
+![Fortify](https://img.shields.io/badge/Fortify-SAST%2FDAST-5A5A5A)
+![Nexus IQ](https://img.shields.io/badge/Nexus_IQ-SCA-1B1C30?logo=sonatype&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?logo=aqua&logoColor=white)
+
+**Observability**<br/>
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+![Elastic Stack](https://img.shields.io/badge/ELK-005571?logo=elasticstack&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?logo=datadog&logoColor=white)
+
+**Systems, cloud & scripting**<br/>
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?logo=googlecloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+
+### 🌱 Currently
+
+- Going deeper on **Terraform** and **Ansible** for infrastructure as code
+- Next for k8s-gitops-platform: image signing with cosign, External Secrets, and canary releases with Argo Rollouts
+
+---
+
+<p align="center"><i>Always happy to talk Kubernetes, GitOps and platform engineering — say hi on <a href="https://www.linkedin.com/in/ekajatirasa">LinkedIn</a>.</i></p>
